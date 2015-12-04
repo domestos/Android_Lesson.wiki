@@ -1,7 +1,5 @@
 
 
-### FrameLayout
-***
 Lesson2
 https://www.youtube.com/watch?v=l8Yd5NmKybw&index=2&list=PLphUe1rGP9IuJC5z9XhnP4BbUx4TI3VZ8
 
